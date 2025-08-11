@@ -54,6 +54,3 @@ If there’s no match, NULLs are returned for the missing side.
 3. Run the corresponding JOIN commands in your SQL environment to see results.
 
 ---
-
-I can also make a **sample dataset table** for PATIENT, DOCTOR, and APPOINTMENT so readers can directly test these joins.
-Do you want me to add that?
